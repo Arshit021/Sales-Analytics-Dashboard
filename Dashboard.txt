@@ -1,0 +1,28 @@
+🚀 Federal Student Loan Analysis Dashboard | Power BI Project
+I recently built an interactive Power BI dashboard to analyze Federal Student Loan (FFEL – Subsidized) data across different school types and U.S. states.
+📊 What this dashboard shows
+✔ 
+Total Recipients
+Total Loans Originated
+Total Loan Disbursed Amount
+✔ Visual Analysis
+Clustered Column Chart to compare loan amounts by School Type (Public, Private, Proprietary)
+Donut Chart to show the percentage distribution of loan amounts
+Filled/Map Visualization to analyze geographical distribution of disbursements by location
+✔ Interactivity
+Dropdown slicers for:
+School Type
+State
+All visuals update dynamically based on user selection
+🛠 Tools & Skills Used
+Power BI Desktop
+Power Query (data cleaning & transformation)
+Data modeling & aggregation
+KPI creation
+Interactive slicers & map visuals
+Dashboard design & formatting best practices
+🔍 Key Insight
+The analysis clearly shows that Public institutions receive the majority of the loan amount, followed by Private institutions, with Proprietary schools receiving a significantly smaller share.
+🎯 Objective
+To create a clean, user-friendly, and professional dashboard that enables quick insights into student loan distribution and supports data-driven decision-making.
+📌 This project helped me strengthen my data visualization, analytical thinking, and Power BI skills.
